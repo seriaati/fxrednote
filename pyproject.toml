@@ -1,0 +1,14 @@
+[project]
+name = "fxrednote"
+version = "0.1.0"
+description = "Fix rednote (xiaohongshu) embeds on Discord"
+requires-python = ">=3.14"
+dependencies = [
+    "cachetools>=8.0.3",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "uvicorn>=0.54.0",
+]
+
+[tool.ruff]
+line-length = 100
